@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Title-of-my-document)
+2. [My subtopic title](#My-subtopic-Title)
+
 # Title of my document
 ## Subtitle
 Here is my documentation.
@@ -10,6 +14,3 @@ Here is my documentation.
 
 [avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)
 
-#Table of Contents
-1. [My Topic Title](My-Topic-Title)
-2. [My subtopic title](My-subtopic-Title)
