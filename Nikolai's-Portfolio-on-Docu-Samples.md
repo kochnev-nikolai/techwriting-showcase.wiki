@@ -13,5 +13,13 @@ Here is my documentation.
 ## Ikigai
 ![This is ikigai](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/2022-03-10_18-37-04.png)
 
+## Email
 [avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)
+
+## Video
+<div align="left">
+      <a href="https://youtu.be/K-sJlazoP-k">
+         <img src="https://img.youtube.com/vi/K-sJlazoP-k/0.jpg" style="width:100%;">
+      </a>
+</div>
 
