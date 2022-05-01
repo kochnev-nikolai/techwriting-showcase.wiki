@@ -5,3 +5,5 @@ Here is my documentation.
 |col1 | col2 | col3 | col4|
 ---|---|---|---
 | text1 | text2 | text3 | text4|
+
+![This is ikigai](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/2022-03-10_18-37-04.png)
