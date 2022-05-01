@@ -1,6 +1,6 @@
 # Table of Contents
 1. [My Topic Title](#Title-of-my-document)
-2. [My subtopic title](#My-subtopic-Title)
+2. [My subtopic title](#Ikigai)
 
 # Title of my document
 ## Subtitle
@@ -10,6 +10,7 @@ Here is my documentation.
 ---|---|---|---
 | text1 | text2 | text3 | text4|
 
+## Ikigai
 ![This is ikigai](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/2022-03-10_18-37-04.png)
 
 [avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)
