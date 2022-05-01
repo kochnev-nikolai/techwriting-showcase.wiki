@@ -2,6 +2,6 @@
 ## Subtitle
 Here is my documentation.
 
-|col1 | col2 | col3 |
+|col1 | col2 | col3 | col4 |
 ---|---|---
 | text1 | text2 | text3 |
