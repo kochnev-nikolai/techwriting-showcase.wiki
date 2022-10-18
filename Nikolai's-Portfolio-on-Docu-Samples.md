@@ -1,12 +1,9 @@
 This short manual will show you my skills as a technical writer. Let us create a new event in Calendar for your account in Windows 10.
 # Table of Contents
-1. [Calendar](#Calendar)
-2. [What can you do with calendar?](#What-Can-You-Do-with-Calendar)
-3. [How to Quickly Create a New Event?](#How-to-Quickly-Create-a-New-Event)
+1. [What can you do with calendar?](#What-Can-You-Do-with-Calendar)
+2. [How to Quickly Create a New Event?](#How-to-Quickly-Create-a-New-Event)
 3. [Screenshots](#Screenshots)
 4. [Contact me](#Contact-me)
-
-# Calendar
 
 ## What Can You Do with Calendar?
 With Microsoft Calendar, you can quickly schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
