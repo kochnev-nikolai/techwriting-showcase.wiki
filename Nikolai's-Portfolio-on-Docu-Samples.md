@@ -5,7 +5,7 @@ This short manual will show you my skills as a technical writer. Let us see, how
 3. [Screenshots](#Screenshots)
 4. [Contact me](#Contact-me)
 
-## What Can You Do with Calendar?
+## What Can You Do with the Calendar?
 With Microsoft Calendar, you can quickly schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
 
 ## How to Quickly Create a New Event?
