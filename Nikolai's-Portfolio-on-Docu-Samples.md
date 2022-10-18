@@ -16,7 +16,7 @@ Here is my documentation.
 ## Email
 [avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)
 
-## Video
+## How to Create an Event
 <div align="left">
       <a href="https://youtu.be/K-sJlazoP-k">
          <img src="https://img.youtube.com/vi/K-sJlazoP-k/0.jpg" style="width:100%;">
