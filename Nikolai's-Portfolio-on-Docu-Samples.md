@@ -2,7 +2,7 @@ This short manual will show you my skills as a technical writer. Let us see, how
 # Table of Contents
 1. [What can you do with the calendar?](#What-Can-You-Do-with-the-Calendar)
 2. [How to quickly create a new event?](#How-to-Quickly-Create-a-New-Event)
-3. [Screenshots](#Screenshots)
+3. [Related screenshots](#Related-Screenshots)
 4. [Contact me](#Contact-me)
 
 ## What Can You Do with the Calendar?
@@ -18,7 +18,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
     _**Note**: If you don't fill in the Event name field, it will be titled as Untitled._
 
-## Screenshots
+## Related Screenshots
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20001%20Create%20event%20Frame.png)
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20002%20Create%20event%20Frame.png)
 
