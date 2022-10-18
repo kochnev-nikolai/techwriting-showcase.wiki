@@ -23,7 +23,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20001%20Create%20event%20Frame.png)
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20002%20Create%20event%20Frame.png)
 
-## Video: How to Create an Event
+## Video: How to Create a New event?
 <div align="left">
       <a href="https://youtu.be/K-sJlazoP-k">
          <img src="https://img.youtube.com/vi/K-sJlazoP-k/0.jpg" style="width:700;">
