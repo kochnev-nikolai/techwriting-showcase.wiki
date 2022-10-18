@@ -34,7 +34,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
 ## Contact Me
 Email: [avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)  
-LinkedIn: [nikolay.kochnev](https://www.linkedin.com/in/kochnev-nickolay)
+LinkedIn: [kochnev-nickolay](https://www.linkedin.com/in/kochnev-nickolay)
 
 |col1 | col2 | col3 | col4|
 ---|---|---|---
