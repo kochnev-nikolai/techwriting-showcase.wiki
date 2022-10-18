@@ -25,16 +25,16 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/0001.png)
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/0002.png)
 
-## Contact Me
-[avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)  
-[LinkedIn](https://www.linkedin.com/in/kochnev-nickolay)
-
 ## Video: How to Create an Event
 <div align="left">
       <a href="https://youtu.be/K-sJlazoP-k">
          <img src="https://img.youtube.com/vi/K-sJlazoP-k/0.jpg" style="width:100%;">
       </a>
 </div>
+
+## Contact Me
+Email: [avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)  
+LinkedIn: [nikolay.kochnev](https://www.linkedin.com/in/kochnev-nickolay)
 
 |col1 | col2 | col3 | col4|
 ---|---|---|---
