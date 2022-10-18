@@ -11,7 +11,7 @@ Here is my documentation.
 | text1 | text2 | text3 | text4|
 
 ## Main window 
-![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/2022-10-18_15-18-09.png)
+![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/commit/3157d38323ba4d21a700262e2b701d0da6358560)
 
 ## Email
 [avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)
