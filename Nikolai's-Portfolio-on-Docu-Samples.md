@@ -1,4 +1,4 @@
-This tutorial will show you how to create a new event in Calendar for your account in Windows 10.
+This short manual will show you my skills as a technical writer. Let us create a new event in Calendar for your account in Windows 10.
 # Table of Contents
 1. [Calendar](#Calendar)
 2. [What can you do with calendar?](#What-Can-You-Do-with-Calendar)
