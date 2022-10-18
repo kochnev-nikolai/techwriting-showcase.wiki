@@ -21,7 +21,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
     _**Note**: If you don't fill in the Event name field, it will be titled as Untitled._
 
 ## Main window 
-![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/001.png)
+![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/001.png width="400")
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/002.png)
 
 ## Contact Me
