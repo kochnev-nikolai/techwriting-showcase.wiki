@@ -12,13 +12,13 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
 ## How to Create an Event
 1. In Calendar, choose an option:
-    * Click an empty time slot in the calendar grid.
+    * In the calendar grid, click an empty time slot and click **More details**.
     * Click **New event**.
 2. In the window that opens: 
     * Fill in the fields: Event name, Location, Start, End, Event description.
     * Click **Save**.
 
-    _Note! If you don't fill in the **Event name** field, it will be titled as Untitled._
+    _**Note**: If you don't fill in the **Event name** field, it will be titled as Untitled._
 
 ## Main window 
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Main%20window_2022-10-18_15-40-11.png)
