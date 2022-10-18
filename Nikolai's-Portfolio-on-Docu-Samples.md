@@ -19,8 +19,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
     _**Note**: If you don't fill in the Event name field, it will be titled as Untitled._
 
 ## Screenshots
-![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20001%20Create%20event.png)
-![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20002%20Create%20event.png)
+![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20001%20Create%20event%20Frame.png)
+![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20002%20Create%20event%20Frame.png)
 
 ## Video: How to Create an Event
 <div align="left">
