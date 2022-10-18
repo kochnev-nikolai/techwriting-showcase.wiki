@@ -28,7 +28,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 ## Video: How to Create an Event
 <div align="left">
       <a href="https://youtu.be/K-sJlazoP-k">
-         <img src="https://img.youtube.com/vi/K-sJlazoP-k/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/K-sJlazoP-k/0.jpg" style="width:700;">
       </a>
 </div>
 
