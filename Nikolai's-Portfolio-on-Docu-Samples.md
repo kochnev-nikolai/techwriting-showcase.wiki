@@ -16,7 +16,7 @@ Here is my documentation.
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Main%20window_2022-10-18_15-40-11.png)
 
 ## Contact Me
-[avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)
+[avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)  
 [LinkedIn](https://www.linkedin.com/in/kochnev-nickolay)
 
 ## How to Create an Event
