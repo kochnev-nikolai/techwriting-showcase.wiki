@@ -8,8 +8,8 @@ This tutorial will show you to create a new event in Calendar for your account i
 ## How to Create an Event
 1. Click **New event**.
 2. In the window that opens: 
-* fill in the required fields (Event name, Location, Start, End, Event description);
-* click **Save**.
+    * fill in the required fields (Event name, Location, Start, End, Event description);
+    * click **Save**.
 
 ## Main window 
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Main%20window_2022-10-18_15-40-11.png)
