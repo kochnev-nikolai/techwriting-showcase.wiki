@@ -2,7 +2,8 @@
 This tutorial will show you to create a new event in Calendar for your account in Windows 10.
 1. [Calendar](#Calendar)
 2. [What can you do with calendar?](#What-Can-You-Do-with-Calendar)
-3. [Main window](#Main-window)
+3. [How to Quickly Create a New Event?](#How-to-Quickly-Create-a-New-Event)
+3. [Screenshots](#Screenshots)
 4. [Contact me](#Contact-me)
 
 # Calendar
@@ -20,7 +21,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
     _**Note**: If you don't fill in the Event name field, it will be titled as Untitled._
 
-## Main window 
+## Screenshots
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/0001.png)
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/0002.png)
 
