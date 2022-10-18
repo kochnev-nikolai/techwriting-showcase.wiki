@@ -1,6 +1,6 @@
 This short manual will show you my skills as a technical writer (text, screenshots and video). Let us see, how to create a new event in the Calendar app in Windows 10.
 # Table of Contents
-1. [What can you do with the calendar?](#What-Can-You-Do-with-the-Calendar)
+1. [What can you do with the Calendar?](#What-Can-You-Do-with-the-Calendar)
 2. [How to quickly create a new event?](#How-to-Quickly-Create-a-New-Event)
 3. [Related screenshots](#Related-Screenshots)
 4. [Video: How to Create an Event](#Video-How-to-Create-an-Event)
