@@ -18,7 +18,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
     * Fill in the fields: Event name, Location, Start, End, Event description.
     * Click **Save**.
 
-|Note! If you don't fill in the Event name field, it will be titled as Untitled.|
+    _Note! If you don't fill in the Event name field, it will be titled as Untitled._
 
 ## Main window 
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Main%20window_2022-10-18_15-40-11.png)
