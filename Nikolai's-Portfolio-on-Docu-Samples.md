@@ -16,7 +16,7 @@ This tutorial will show you to create a new event in Calendar for your account i
 [avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)  
 [LinkedIn](https://www.linkedin.com/in/kochnev-nickolay)
 
-## How to Create an Event
+## Video: How to Create an Event
 <div align="left">
       <a href="https://youtu.be/K-sJlazoP-k">
          <img src="https://img.youtube.com/vi/K-sJlazoP-k/0.jpg" style="width:100%;">
