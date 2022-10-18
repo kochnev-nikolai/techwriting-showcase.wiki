@@ -1,8 +1,8 @@
 # Table of Contents
-1. [Calendar](#Title-of-my-document)
+1. [Calendar](#Calendar)
 2. [My subtopic title](#Ikigai)
 
-# Title of my document
+# Calendar
 ## Subtitle
 Here is my documentation.
 
@@ -10,7 +10,7 @@ Here is my documentation.
 ---|---|---|---
 | text1 | text2 | text3 | text4|
 
-## Ikigai
+## Main window 
 ![This is ikigai](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/2022-03-10_18-37-04.png)
 
 ## Email
