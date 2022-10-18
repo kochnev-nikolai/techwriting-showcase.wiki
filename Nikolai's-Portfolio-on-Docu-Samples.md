@@ -2,6 +2,7 @@
 This tutorial will show you to create a new event in Calendar for your account in Windows 10.
 1. [Calendar](#Calendar)
 2. [Main window](#Main-window)
+3. [Contact me](#Contact-me)
 
 # Calendar
 ## Subtitle
