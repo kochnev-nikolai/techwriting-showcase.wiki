@@ -15,7 +15,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
     * Click an empty time slot in the calendar grid.
     * Click **New event**.
 2. In the window that opens: 
-    * Fill in the fields: Event name, Location, Start, End, Event description;
+    * Fill in the fields: Event name, Location, Start, End, Event description.
     * Click **Save**.
 
 ## Main window 
