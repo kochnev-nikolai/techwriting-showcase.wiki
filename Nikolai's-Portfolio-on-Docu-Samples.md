@@ -11,7 +11,7 @@ This tutorial will show you to create a new event in Calendar for your account i
 With Microsoft Calendar, you can quickly schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
 
 ## How to Create an Event
-1. In Calendar choose an option:
+1. In Calendar, choose an option:
     * Click an empty time slot in the calendar grid.
     * Click **New event**.
 2. In the window that opens: 
