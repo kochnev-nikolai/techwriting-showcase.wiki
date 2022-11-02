@@ -14,13 +14,13 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
     * Use the **Ctrl + N** keyboard shortcut.
     * Click **New event**.
 2. In the window that opens: 
-    * Fill in the required fields: 
-        * Event name; 
-        * Location;
-        * Start;
-        * End;
-        * All day;
-        * Event description.
+    * Fill in the required fields in the Details section: 
+        * In the Event name field, specify the event title. If you don't fill in this field, it will be titled as Untitled.
+        * In the Location field, enter where the event takes place.
+        * In the Start field, specify when your event begins.
+        * In the End field, specify when your event finishes.
+        * Use the **All day** checkbox, if the event lasts the whole day.
+        * In the untitled field, you enter any addition information you need.
 
     * Click **Save**.
 
