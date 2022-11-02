@@ -19,7 +19,9 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
         * Location;
         * Start;
         * End;
+        * All day;
         * Event description.
+
     * Click **Save**.
 
     _**Note**: If you don't fill in the Event name field, it will be titled as Untitled._
