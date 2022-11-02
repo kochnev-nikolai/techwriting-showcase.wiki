@@ -21,8 +21,13 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
         * In the End field, specify when your event finishes.
         * Use the All day checkbox, if the event lasts the whole day.
         * In the untitled field, enter any addition information you need.
+    * Use additional options:
+        * use the Reminder drop-down menu to select how long before you should receive an alert about the event.
+        * choose Repeat to set the repeat interval, if your event happens regularly.
 
     * Click **Save**.
+
+Great! You have created the event and you can see it on the Calendar. 
 
 ## Related Screenshots
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20001%20Create%20event%20Frame.png)
