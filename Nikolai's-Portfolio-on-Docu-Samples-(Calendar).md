@@ -27,7 +27,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
     * Click **Save**.
 
-Great! You have created the event and you can see it on the Calendar. 
+    Great! You have created the event and you can see it on the Calendar. 
 
 ## Related Screenshots
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20001%20Create%20event%20Frame.png)
