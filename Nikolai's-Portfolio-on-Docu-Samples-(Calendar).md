@@ -3,7 +3,7 @@ This short manual will show you my skills as a technical writer (text, screensho
 1. [What can you do with the Calendar?](#What-Can-You-Do-with-the-Calendar)
 2. [How to quickly create a new event?](#How-to-Quickly-Create-a-New-Event)
 3. [How to edit your event?](#How-to-Edit-Your-Event)
-4. [How to remove your event?](#How-to-Remove-Your-Event?)
+4. [How to remove your event?](#How-to-Remove-Your-Event)
 5. [Video: How to Create an Event](#Video-How-to-Create-an-Event)
 6. [Contact me](#Contact-me)
 
