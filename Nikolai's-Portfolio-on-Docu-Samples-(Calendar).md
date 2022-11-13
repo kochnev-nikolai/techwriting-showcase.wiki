@@ -13,7 +13,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 1. In Calendar, choose an option:
     * Use the **Ctrl + N** keyboard shortcut.
     * Click **New event**.
-2. In the window that opens: 
+2. In the event window that opens: 
     * Fill in the required fields in the Details section: 
         * In the Event name field, specify the event title. If you don't fill in this field, it will be titled as Untitled.
         * In the Location field, enter where the event takes place.
@@ -32,6 +32,12 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 ## Related Screenshots
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20001%20Create%20event%20Frame.png)
 ![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20002%20Create%20event%20Frame.png)
+
+## How to Edit Your Event?
+
+1. In the Calendar, click on the desired event.
+2. In the pop-up window, click on the event.
+3. In the event window that opens, edit the data and click **Save**.
 
 ## Video: How to Create a New Event?
 <div align="left">
