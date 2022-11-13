@@ -4,7 +4,7 @@ This short manual will show you my skills as a technical writer (text, screensho
 2. [How to create a new event?](#How-to-Quickly-Create-a-New-Event)
 3. [How to edit your event?](#How-to-Edit-Your-Event)
 4. [How to remove your event?](#How-to-Remove-Your-Event)
-5. [Sample video: How to create an event](#Video-How-to-Create-an-Event)
+5. [Sample video: how to create an event](#Video-How-to-Create-an-Event)
 6. [Contact me](#Contact-me)
 
 ## What Can You Do with the Calendar?
