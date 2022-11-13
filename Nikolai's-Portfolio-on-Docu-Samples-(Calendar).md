@@ -41,6 +41,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 3. In the event window that opens, edit the data and click **Save**.
 
 ## How to Remove Your Event?
+1. In the Calendar, right-click on your event.
+2. In the context menu that appears, click **Delete**.
 
 ## Video: How to Create a New Event?
 <div align="left">
