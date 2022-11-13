@@ -3,8 +3,9 @@ This short manual will show you my skills as a technical writer (text, screensho
 1. [What can you do with the Calendar?](#What-Can-You-Do-with-the-Calendar)
 2. [How to quickly create a new event?](#How-to-Quickly-Create-a-New-Event)
 3. [How to edit your event?](#How-to-Edit-Your-Event)
-4. [Video: How to Create an Event](#Video-How-to-Create-an-Event)
-5. [Contact me](#Contact-me)
+4. [How to remove your event?](#How-to-Remove-Your-Event?)
+5. [Video: How to Create an Event](#Video-How-to-Create-an-Event)
+6. [Contact me](#Contact-me)
 
 ## What Can You Do with the Calendar?
 With Microsoft Calendar, you can quickly schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
@@ -38,6 +39,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 1. In the Calendar, hover the cursor over your event.
 2. In the pop-up window, click **View event**.
 3. In the event window that opens, edit the data and click **Save**.
+
+## How to Remove Your Event?
 
 ## Video: How to Create a New Event?
 <div align="left">
