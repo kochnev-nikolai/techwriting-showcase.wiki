@@ -35,8 +35,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
 ## How to Edit Your Event?
 
-1. In the Calendar, click on the desired event.
-2. In the pop-up window, click on the event.
+1. In the Calendar, hover the cursor over your event.
+2. In the pop-up window, click **View event**.
 3. In the event window that opens, edit the data and click **Save**.
 
 ## Video: How to Create a New Event?
