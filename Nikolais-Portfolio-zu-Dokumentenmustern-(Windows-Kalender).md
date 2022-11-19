@@ -1,8 +1,13 @@
-Diese Kurzanleitung zeigt Ihnen meine Fähigkeiten als Technischer Redakteur (Text, Screenshots und Video). Lassen Sie uns sehen, wie Sie New event in der Calendar App (Version 16005.14326.20970.0) in Windows 10 erstellen.
+Diese Kurzanleitung zeigt Ihnen meine Fähigkeiten als Technischer Redakteur (Text, Screenshots und Video). Lassen Sie uns sehen, wie Sie New event in der Kalendar App (Version 16005.14326.20970.0) in Windows 10 erstellen.
 
 # Inhaltsverzeichnis
+[Was kann ich mit dem Kalender tun?](#Was-kann-ich-mit-dem-Kalender-tun)
+[Wie erstelle ich ein neues Ereignis?](#Wie-erstelle-ich-ein-neues-Ereignis)
+[Wie bearbeite ich das Ereignis?](#Wie-bearbeite-ich-das-Ereignis)
+[Wie entferne ich das Ereignis?](#Wie-entferne-ich-das-Ereignis)
+[Video: Wie arbeite ich mit Ereignissen?](#Video-Wie-arbeite-ich-mit-Ereignissen)
 
-## Was können Sie mit dem Kalender tun?
+## Was kann ich mit dem Kalender tun?
 Mit Microsoft Calendar können Sie Besprechungen und Ereignisse schnell planen und Erinnerungen an anstehende Aktivitäten erhalten, damit Sie immer wissen, was als Nächstes ansteht.
 
 ## Wie erstelle ich ein neues Ereignis?
@@ -27,3 +32,14 @@ Mit Microsoft Calendar können Sie Besprechungen und Ereignisse schnell planen u
     * Klicken Sie auf Speichern.
 
 Groß! Sie haben das Ereignis erstellt und können es im Kalender sehen.
+
+## Wie bearbeite ich das Ereignis?
+1. Bewegen Sie im Kalender den Mauszeiger über Ihr Ereignis.
+2. Klicken Sie im Popup-Fenster auf Ereignis anzeigen.
+3. Bearbeiten Sie im sich öffnenden Ereignisfenster die Daten und klicken Sie auf Speichern.
+
+## Wie entferne ich das Ereignis?
+1. Klicken Sie im Kalender mit der rechten Maustaste auf Ihr Ereignis.
+2. Klicken Sie im angezeigten Kontextmenü auf Löschen.
+
+## Video: Wie arbeite ich mit Ereignissen?
