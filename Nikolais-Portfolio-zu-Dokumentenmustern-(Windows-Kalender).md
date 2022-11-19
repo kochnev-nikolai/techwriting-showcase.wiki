@@ -1,11 +1,11 @@
 Diese Kurzanleitung zeigt Ihnen meine Fähigkeiten als Technischer Redakteur (Text, Screenshots und Video). Lassen Sie uns sehen, wie Sie New event in der Kalendar App (Version 16005.14326.20970.0) in Windows 10 erstellen.
 
 # Inhaltsverzeichnis
-[Was kann ich mit dem Kalender tun?](#Was-kann-ich-mit-dem-Kalender-tun)
-[Wie erstelle ich ein neues Ereignis?](#Wie-erstelle-ich-ein-neues-Ereignis)
-[Wie bearbeite ich das Ereignis?](#Wie-bearbeite-ich-das-Ereignis)
-[Wie entferne ich das Ereignis?](#Wie-entferne-ich-das-Ereignis)
-[Video: Wie arbeite ich mit Ereignissen?](#Video-Wie-arbeite-ich-mit-Ereignissen)
+1. [Was kann ich mit dem Kalender tun?](#Was-kann-ich-mit-dem-Kalender-tun)
+2. [Wie erstelle ich ein neues Ereignis?](#Wie-erstelle-ich-ein-neues-Ereignis)
+3. [Wie bearbeite ich das Ereignis?](#Wie-bearbeite-ich-das-Ereignis)
+4. [Wie entferne ich das Ereignis?](#Wie-entferne-ich-das-Ereignis)
+5. [Video: Wie arbeite ich mit Ereignissen?](#Video-Wie-arbeite-ich-mit-Ereignissen)
 
 ## Was kann ich mit dem Kalender tun?
 Mit Microsoft Calendar können Sie Besprechungen und Ereignisse schnell planen und Erinnerungen an anstehende Aktivitäten erhalten, damit Sie immer wissen, was als Nächstes ansteht.
