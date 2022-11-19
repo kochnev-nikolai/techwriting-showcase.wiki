@@ -7,6 +7,23 @@ Mit Microsoft Calendar können Sie Besprechungen und Ereignisse schnell planen u
 
 ## Wie erstelle ich ein neues Ereignis?
 1. Wählen Sie im Kalender eine Option aus:
-    * Verwenden Sie die Tastenkombination Strg + N.
-    * Klicken Sie auf New event.
+    * Verwenden Sie die Tastenkombination **Strg + N**.
+    * Klicken Sie auf **New event**.
 
+2. Im sich öffnenden Ereignisfenster:
+
+    * Füllen Sie die erforderlichen Felder im Abschnitt Details aus:
+        * Geben Sie im Feld Name des Ereignisses den Titel des Ereignisses an. Wenn Sie dieses Feld nicht ausfüllen, wird es mit „Ohne Titel“ betitelt.
+        * Geben Sie im Feld Ort ein, wo die Veranstaltung stattfindet.
+        * Geben Sie im Feld Start an, wann Ihr Event beginnt.
+        * Geben Sie im Feld Ende an, wann Ihr Ereignis endet.
+        * Verwenden Sie das Kontrollkästchen Ganztägig, wenn das Ereignis den ganzen Tag dauert.
+        * Geben Sie im unbenannten Feld zusätzliche Informationen ein, die Sie benötigen.
+
+    * Verwenden Sie zusätzliche Optionen:
+        * Verwenden Sie das Dropdown-Menü Erinnerung, wenn Sie möchten, dass die App Sie im Voraus über das Ereignis informiert.
+        * Wählen Sie Wiederholen, um das Wiederholungsintervall festzulegen, wenn Ihr Ereignis regelmäßig stattfindet.
+
+    * Klicken Sie auf Speichern.
+
+Groß! Sie haben das Ereignis erstellt und können es im Kalender sehen.
