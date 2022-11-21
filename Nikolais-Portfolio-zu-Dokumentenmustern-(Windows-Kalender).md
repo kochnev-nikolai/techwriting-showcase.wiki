@@ -19,7 +19,7 @@ Mit Microsoft Calendar können Sie Besprechungen und Ereignisse schnell planen u
 
     * Füllen Sie die erforderlichen Felder im Abschnitt Details aus:
         * Geben Sie im Feld Name des Ereignisses den Titel des Ereignisses an. Wenn Sie dieses Feld nicht ausfüllen, wird es mit „Ohne Titel“ betitelt.
-        * Geben Sie im Feld Ort ein, wo die Veranstaltung stattfindet.
+        * Geben Sie im Feld Ort ein, wo die Ereignis stattfindet.
         * Geben Sie im Feld Start an, wann Ihr Ereignis beginnt.
         * Geben Sie im Feld Ende an, wann Ihr Ereignis endet.
         * Verwenden Sie das Kontrollkästchen Ganztägig, wenn das Ereignis den ganzen Tag dauert.
