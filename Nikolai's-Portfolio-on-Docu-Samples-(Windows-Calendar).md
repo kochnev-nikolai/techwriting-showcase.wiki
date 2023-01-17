@@ -37,7 +37,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
 1. In the Calendar, hover the cursor over your event.
 2. In the pop-up window, click **View event**.
-3. In the event window that opens, edit the data and click **Save**.
+3. In the event window that opens, edit the data. 
+4. Click **Save**.
 
 ## How to Remove Your Event?
 1. In the Calendar, right-click on your event.
