@@ -55,6 +55,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 1. In the Calendar, right-click on your event.
 2. In the context menu that appears, click **Delete**.
 
+![2023-01-17_14-06-31 (2)](https://user-images.githubusercontent.com/99384643/212884681-da089f0f-e292-4407-ab91-b4a1b94461ee.png)
+
 ## Video: How to Create an Event?
 <div align="left">
       <a href="https://youtu.be/K-sJlazoP-k">
