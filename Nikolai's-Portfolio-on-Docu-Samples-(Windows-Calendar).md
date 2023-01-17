@@ -31,8 +31,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
     Great! You have created the event and you can see it on the Calendar. 
 
-![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20001%20Create%20event%20Frame.png)
-![Main window](https://github.com/kochnev-nikolai/techwriting-showcase/blob/main/Web%20002%20Create%20event%20Frame.png)
+![2023-01-17_14-04-42 (2)](https://user-images.githubusercontent.com/99384643/212886264-1024bfa5-cac1-4bde-81b5-0f5ecdfeeab6.png)
+![2023-01-17_13-59-20 (2)](https://user-images.githubusercontent.com/99384643/212886270-cef34cc0-a6a7-4e0d-8271-3604a99e9500.png)
 
 ## How to Edit Your Event?
 
