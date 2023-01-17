@@ -5,7 +5,6 @@ This short manual will show you my skills as a technical writer (text, screensho
 1. [How to edit your event?](#How-to-Edit-Your-Event)
 1. [How to repeat your event?](#How-to-Repeat-Your-Event)
 1. [How to remove your event?](#How-to-Remove-Your-Event)
-1. [Video: how to create an event](#Video-How-to-Create-an-Event)
 1. [Contact me](#Contact-me)
 
 ## What Can You Do with the Calendar?
@@ -58,13 +57,6 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 2. In the context menu that appears, click **Delete**.
 
 ![2023-01-17_14-06-31 (2)](https://user-images.githubusercontent.com/99384643/212884681-da089f0f-e292-4407-ab91-b4a1b94461ee.png)
-
-## Video: How to Create an Event?
-<div align="left">
-      <a href="https://youtu.be/K-sJlazoP-k">
-         <img src="https://img.youtube.com/vi/K-sJlazoP-k/0.jpg" style="width:700;">
-      </a>
-</div>
 
 ## Contact Me
 If you like this docu sample, please contact me.  
