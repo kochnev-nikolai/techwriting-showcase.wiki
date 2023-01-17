@@ -41,6 +41,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 3. In the event window that opens, edit the data. 
 4. Click **Save**.
 
+![2023-01-17_14-31-11](https://user-images.githubusercontent.com/99384643/212889269-80861e41-7ad7-4ee8-a04c-460e153bf13a.png)
+
 ## How to Repeat Your Event?
 1. Choose one of two options:
     * create a new event as described in [How to create a new event](#How-to-Create-a-New-Event): *Calendar* → *New event*;
