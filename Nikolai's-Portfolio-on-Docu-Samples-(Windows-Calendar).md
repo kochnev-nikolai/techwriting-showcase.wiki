@@ -62,7 +62,3 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 If you like this docu sample, please contact me.  
 * Email: [avvisatori@yandex.ru](mailto:avvisatori@yandex.ru)  
 * LinkedIn: [kochnev-nickolay](https://www.linkedin.com/in/kochnev-nickolay)
-
-|col1 | col2 | col3 | col4|
----|---|---|---
-| text1 | text2 | text3 | text4|
