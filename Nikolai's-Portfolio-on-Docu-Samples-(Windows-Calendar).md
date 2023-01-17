@@ -5,7 +5,7 @@ This short manual will show you my skills as a technical writer (text, screensho
 1. [How to edit your event?](#How-to-Edit-Your-Event)
 1. [How to repeat your event?](#How-to-Repeat-Your-Event)
 1. [How to remove your event?](#How-to-Remove-Your-Event)
-1. [Sample video: how to create an event](#Video-How-to-Create-an-Event)
+1. [Video: how to create an event](#Video-How-to-Create-an-Event)
 1. [Contact me](#Contact-me)
 
 ## What Can You Do with the Calendar?
@@ -53,7 +53,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 1. In the Calendar, right-click on your event.
 2. In the context menu that appears, click **Delete**.
 
-## Video: How to Create a New Event?
+## Video: How to Create an Event?
 <div align="left">
       <a href="https://youtu.be/K-sJlazoP-k">
          <img src="https://img.youtube.com/vi/K-sJlazoP-k/0.jpg" style="width:700;">
