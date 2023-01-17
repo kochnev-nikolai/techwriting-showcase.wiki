@@ -1,11 +1,12 @@
 This short manual will show you my skills as a technical writer (text, screenshots and video). Let us see, how to create a new event in the Calendar app (version 16005.14326.20970.0) in Windows 10.
 # Table of Contents
 1. [What can you do with the Calendar?](#What-Can-You-Do-with-the-Calendar)
-2. [How to create a new event?](#How-to-Quickly-Create-a-New-Event)
-3. [How to edit your event?](#How-to-Edit-Your-Event)
-4. [How to remove your event?](#How-to-Remove-Your-Event)
-5. [Sample video: how to create an event](#Video-How-to-Create-an-Event)
-6. [Contact me](#Contact-me)
+1. [How to create a new event?](#How-to-Quickly-Create-a-New-Event)
+1. [How to edit your event?](#How-to-Edit-Your-Event)
+1. [How to repeat your event](#How-to-Repeat-Your-Event)
+1. [How to remove your event?](#How-to-Remove-Your-Event)
+1. [Sample video: how to create an event](#Video-How-to-Create-an-Event)
+1. [Contact me](#Contact-me)
 
 ## What Can You Do with the Calendar?
 With Microsoft Calendar, you can quickly schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
@@ -39,6 +40,9 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 2. In the pop-up window, click **View event**.
 3. In the event window that opens, edit the data. 
 4. Click **Save**.
+
+## How to Repeat Your Event?
+
 
 ## How to Remove Your Event?
 1. In the Calendar, right-click on your event.
