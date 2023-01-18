@@ -23,7 +23,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
         * Use the All day checkbox, if the event lasts the whole day.
         * In the untitled field, enter any addition information you need.
     * Use additional options:
-        * To get informed about the event in advance, use the **Reminder** drop-down menu.
+        * To get informed about the event in advance, use the **Reminder** dropdown menu.
         * To set a regular event, click **Repeat** to set the repeat interval. Learn [how to repeat your event](#How-to-repeat-your-event).
 
     * Click **Save**.
