@@ -23,8 +23,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
         * Use the All day checkbox, if the event lasts the whole day.
         * In the untitled field, enter any addition information you need.
     * Use additional options:
-        * Use the Reminder drop-down menu, if you want the app to inform you about the event in advance.
-        * Choose Repeat to set the repeat interval, if your event happens regularly.
+        * To get informed about the event in advance, use the **Reminder** drop-down menu.
+        * To set a regular event, choose **Repeat** to set the repeat interval. See [How to repeat your event](#How-to-repeat-your-event).
 
     * Click **Save**.
 
@@ -44,8 +44,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
 ## How to repeat your event?
 1. Choose one of two options:
-    * create a new event (see [How to create a new event](#How-to-Create-a-New-Event)): *Calendar* → *New event*;
-    * open the existing event in edit mode (see [How to edit your event](#How-to-Edit-Your-Event)): *Calendar* → *Hover the cursor over your event* → *View event*.
+    * create a new event (see [How to create a new event](#How-to-create-a-new-event)): *Calendar* → *New event*;
+    * open the existing event in edit mode (see [How to edit your event](#How-to-edit-your-event)): *Calendar* → *Hover the cursor over your event* → *View event*.
 1. In the event window that opens, click **Repeat**.
 1. Set the following fields: Start, Repeat interval and End.
 1. Click **Save**.
