@@ -7,7 +7,7 @@ This short manual shows my skills as a documentation engineer. Let us see, how t
 1. [How to remove your event?](#How-to-remove-your-event)
 1. [Contact me](#Contact-me)
 
-## What can you do with the Calendar?
+## What can you do with Windows Calendar?
 With Microsoft Calendar, you can quickly schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
 
 ## How to create a new event?
