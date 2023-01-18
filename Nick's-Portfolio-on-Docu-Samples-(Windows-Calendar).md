@@ -44,8 +44,8 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
 ## How to repeat your event?
 1. Choose one of two options:
-    * create a new event (see [how to create a new event](#How-to-create-a-new-event)): *Calendar* → *New event*;
-    * open the existing event in edit mode (see [how to edit your event](#How-to-edit-your-event)): *Calendar* → *Hover the cursor over your event* → *View event*.
+    * create a new event (learn [how to create a new event](#How-to-create-a-new-event)): *Calendar* → *New event*;
+    * open the existing event in edit mode (learn [how to edit your event](#How-to-edit-your-event)): *Calendar* → *Hover the cursor over your event* → *View event*.
 1. In the event window that opens, click **Repeat**.
 1. Fill in the following fields: Start, Repeat interval and End.
 1. Click **Save**.
