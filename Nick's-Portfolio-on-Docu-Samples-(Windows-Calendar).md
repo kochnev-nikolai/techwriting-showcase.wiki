@@ -7,10 +7,10 @@ This short manual shows my skills as a documentation engineer. Let us see, how t
 1. [How to remove your event?](#How-to-Remove-Your-Event)
 1. [Contact me](#Contact-me)
 
-## What Can You Do with the Calendar?
+## What can you do with the Calendar?
 With Microsoft Calendar, you can quickly schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
 
-## How to Create a New Event?
+## How to create a new event?
 1. In Calendar, choose an option:
     * Use the **Ctrl + n** keyboard shortcut.
     * Click **New event**.
@@ -33,7 +33,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 ![2023-01-17_13-59-20 (3)](https://user-images.githubusercontent.com/99384643/212888029-b16612fd-d76c-4a76-b3dd-bfd14d465a10.png)
 ![2023-01-17_14-04-42 (2)](https://user-images.githubusercontent.com/99384643/212887673-58c71ee9-8d2f-40b7-a4b7-0ffbc8bbc6f1.png)
 
-## How to Edit Your Event?
+## How to edit your event?
 
 1. In the Calendar, hover the cursor over your event.
 2. In the pop-up window, click **View event**.
@@ -42,7 +42,7 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
 ![2023-01-17_14-31-11](https://user-images.githubusercontent.com/99384643/212889269-80861e41-7ad7-4ee8-a04c-460e153bf13a.png)
 
-## How to Repeat Your Event?
+## How to repeat your event?
 1. Choose one of two options:
     * create a new event (see [How to create a new event](#How-to-Create-a-New-Event)): *Calendar* → *New event*;
     * open the existing event in edit mode (see [How to edit your event](#How-to-Edit-Your-Event)): *Calendar* → *Hover the cursor over your event* → *View event*.
@@ -52,13 +52,13 @@ With Microsoft Calendar, you can quickly schedule meetings and events and get re
 
 ![2023-01-17_14-04-42 (5)](https://user-images.githubusercontent.com/99384643/212895898-79ac74fb-5043-403f-bfc5-f6f803d29ff5.png)
 
-## How to Remove Your Event?
+## How to remove your event?
 1. In the Calendar, right-click on your event.
 2. In the context menu that appears, click **Delete**.
 
 ![2023-01-17_14-06-31 (2)](https://user-images.githubusercontent.com/99384643/212884681-da089f0f-e292-4407-ab91-b4a1b94461ee.png)
 
-## Contact Me
+## Contact me
 If you like this docu sample, please contact me.  
 * Email: [nikochnev@googlemail.com](mailto:nikochnev@googlemail.com)  
 * LinkedIn: [kochnev-nickolay](https://www.linkedin.com/in/kochnev-nickolay)
