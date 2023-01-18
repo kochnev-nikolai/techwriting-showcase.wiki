@@ -60,6 +60,6 @@ Calendar does not ask for any confirmation and the removal occurs immediately.
 ![2023-01-17_14-06-31 (2)](https://user-images.githubusercontent.com/99384643/212884681-da089f0f-e292-4407-ab91-b4a1b94461ee.png)
 
 ## Contact me
-If you have found the raccoon and like this docu sample, contact me.  
+If you have found the raccoon and like this docu sample, contact me 😊  
 * Email: [nikochnev@googlemail.com](mailto:nikochnev@googlemail.com)  
 * LinkedIn: [kochnev-nickolay](https://www.linkedin.com/in/kochnev-nickolay)
