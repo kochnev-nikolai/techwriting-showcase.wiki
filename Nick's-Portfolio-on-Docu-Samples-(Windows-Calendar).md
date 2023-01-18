@@ -8,7 +8,7 @@ This short manual shows my skills as a documentation engineer. Let us see, how t
 1. [Contact me](#Contact-me)
 
 ## What can you do with Windows Calendar?
-With Microsoft Calendar, you can quickly schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
+With Microsoft Calendar, you can schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
 
 ## How to create a new event?
 1. In Calendar, choose an option:
