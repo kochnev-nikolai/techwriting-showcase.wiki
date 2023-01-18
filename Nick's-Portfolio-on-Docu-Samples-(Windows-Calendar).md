@@ -54,8 +54,7 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 1. In the Calendar, right-click on your event.
 1. In the context menu that appears, click **Delete**.  
 
-`**Attention!**  `
-`Calendar does not ask for any confirmation and the removal occurs immediately.`
+`**Attention!** Calendar does not ask for any confirmation and the removal occurs immediately.`
 
 ![2023-01-17_14-06-31 (2)](https://user-images.githubusercontent.com/99384643/212884681-da089f0f-e292-4407-ab91-b4a1b94461ee.png)
 
