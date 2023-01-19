@@ -53,7 +53,7 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 ## How to remove your event?
 1. In the Calendar, right-click on your event.
 1. In the context menu that appears, click **Delete**.  
-    * If you are removing a single event, it is removed.
+    * If you are removing a single event, it is instantly removed.
     * If you are removing an event from a series of events, choose one of two options: **Delete one** or **Delete all**.
 
 **Attention!**  
