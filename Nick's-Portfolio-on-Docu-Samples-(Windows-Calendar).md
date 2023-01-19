@@ -44,7 +44,7 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 1. Choose one of two options:
     * create a new event (learn [how to create a new event](#How-to-create-a-new-event)): *Calendar* → *New event*;
     * open the existing event in edit mode (learn [how to edit your event](#How-to-edit-your-event)): *Calendar* → *Hover the cursor over your event* → *View event*.
-1. In the event window that opens, click **Repeat**. 🦝
+1. In the event window that opens, click **Repeat**.
 1. Fill in the following fields: Start, Repeat interval and End.
 1. Click **Save**.
 
@@ -62,6 +62,6 @@ Calendar does not ask for any confirmation and the removal occurs immediately.
 ![2023-01-17_14-06-31 (2)](https://user-images.githubusercontent.com/99384643/212884681-da089f0f-e292-4407-ab91-b4a1b94461ee.png)
 
 ## Contact me
-If you have found the raccoon and like this docu sample, contact me 😊  
+If you like this docu sample, contact me.  
 * Email: [nikochnev@googlemail.com](mailto:nikochnev@googlemail.com)  
 * LinkedIn: [kochnev-nickolay](https://www.linkedin.com/in/kochnev-nickolay)
