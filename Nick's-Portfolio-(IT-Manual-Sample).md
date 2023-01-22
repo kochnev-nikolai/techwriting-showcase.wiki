@@ -36,8 +36,8 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 
     * Click **Save**.
 
-![2023-01-17_13-59-20 (3)](https://user-images.githubusercontent.com/99384643/212888029-b16612fd-d76c-4a76-b3dd-bfd14d465a10.png)
-![2023-01-17_14-04-42 (2)](https://user-images.githubusercontent.com/99384643/212887673-58c71ee9-8d2f-40b7-a4b7-0ffbc8bbc6f1.png)
+![2023-01-17_13-58-59 (3)](https://user-images.githubusercontent.com/99384643/213939485-599b93dc-ca2b-48f3-95e4-3b74b0902168.png)
+![2023-01-17_14-04-42 (5)](https://user-images.githubusercontent.com/99384643/213939499-c9e1ef68-f5ac-440d-8334-24465aeb48b2.png)
 
 ## How to edit your event?
 
@@ -46,7 +46,7 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 3. In the event window that opens, edit the data. 
 4. Click **Save**.
 
-![2023-01-17_14-31-11](https://user-images.githubusercontent.com/99384643/212889269-80861e41-7ad7-4ee8-a04c-460e153bf13a.png)
+![2023-01-22_23-38-53 (2)](https://user-images.githubusercontent.com/99384643/213939518-a10b8561-29b9-4166-951a-88edcf045a64.png)
 
 ## How to repeat your event?
 1. Choose one of two options:
@@ -56,7 +56,7 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 1. Fill in the following fields: Start, Repeat interval and End.
 1. Click **Save**.
 
-![2023-01-17_14-04-42 (5)](https://user-images.githubusercontent.com/99384643/212895898-79ac74fb-5043-403f-bfc5-f6f803d29ff5.png)
+![2023-01-17_14-04-42 (6)](https://user-images.githubusercontent.com/99384643/213939537-f9b7eeef-abb3-4a37-a42f-96730963ac84.png)
 
 ## How to remove your event?
 1. In the Calendar, right-click on your event.
@@ -67,7 +67,7 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 **Attention!**  
 Calendar does not ask for any confirmation and the removal occurs immediately.
 
-![2023-01-17_14-06-31 (2)](https://user-images.githubusercontent.com/99384643/212884681-da089f0f-e292-4407-ab91-b4a1b94461ee.png)
+![2023-01-17_14-06-31 (3)](https://user-images.githubusercontent.com/99384643/213939541-75e1dd0a-6976-40de-ac53-098baff0a9ed.png)
 
 ## Contact me
 If you like this docu sample, contact me.  
