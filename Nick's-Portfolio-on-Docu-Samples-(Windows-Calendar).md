@@ -13,6 +13,8 @@ This short manual shows my skills as a documentation engineer. Let us see, how t
       </a>
 </div>
 
+<iframe width="809" height="455" src="https://www.youtube.com/embed/ro7ryoVZzX8" title="Instructional video sample – Windows Calendar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 ## What can you do with Windows Calendar?
 With Microsoft Calendar, you can schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
 
