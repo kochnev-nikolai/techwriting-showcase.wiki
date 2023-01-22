@@ -37,6 +37,8 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
     * Click **Save**.
 
 ![2023-01-17_13-58-59 (3)](https://user-images.githubusercontent.com/99384643/213939485-599b93dc-ca2b-48f3-95e4-3b74b0902168.png)
+<div align="center">Figure 1<div>
+
 ![2023-01-17_14-04-42 (5)](https://user-images.githubusercontent.com/99384643/213939499-c9e1ef68-f5ac-440d-8334-24465aeb48b2.png)
 
 ## How to edit your event?
