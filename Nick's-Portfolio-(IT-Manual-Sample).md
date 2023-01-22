@@ -42,7 +42,7 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 ## How to edit your event?
 
 1. In the Calendar, hover the cursor over your event.
-2. In the pop-up window, click **View event**.
+2. In the pop-up window, click **View event** (see the screenshot below).
 3. In the event window that opens, edit the data. 
 4. Click **Save**.
 
@@ -52,7 +52,7 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 1. Choose one of two options:
     * create a new event (learn [how to create a new event](#How-to-create-a-new-event)): *Calendar* → *New event*;
     * open the existing event in edit mode (learn [how to edit your event](#How-to-edit-your-event)): *Calendar* → *Hover the cursor over your event* → *View event*.
-1. In the event window that opens, click **Repeat**.
+1. In the event window that opens, click **Repeat** (see the screenshot below).
 1. Fill in the following fields: Start, Repeat interval and End.
 1. Click **Save**.
 
@@ -60,7 +60,7 @@ With Microsoft Calendar, you can schedule meetings and events and get reminders 
 
 ## How to remove your event?
 1. In the Calendar, right-click on your event.
-1. In the context menu that appears, click **Delete**.  
+1. In the context menu that appears, click **Delete** (see the screenshot below).  
     * If you are removing a single event, it is instantly removed.
     * If you are removing an event from a series of events, choose one of two options: **Delete one** or **Delete all**.
 
