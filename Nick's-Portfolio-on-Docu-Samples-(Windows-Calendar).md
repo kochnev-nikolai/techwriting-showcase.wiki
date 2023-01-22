@@ -1,7 +1,7 @@
 This short manual shows my skills as a documentation engineer. Let us see, how to create a new event in the Calendar app (version 16005.14326.21256.0) in Windows 10.
 # Table of Contents
 1. [Instructional video sample](#Instructional-video-sample) 
-1. [What can you do with the Calendar?](#What-can-you-do-with-the-Calendar)
+1. [What can you do with Windows Calendar?](#What-can-you-do-with-Windows-Calendar)
 1. [How to create a new event?](#How-to-create-a-new-event)
 1. [How to edit your event?](#How-to-edit-your-event)
 1. [How to repeat your event?](#How-to-repeat-your-event)
