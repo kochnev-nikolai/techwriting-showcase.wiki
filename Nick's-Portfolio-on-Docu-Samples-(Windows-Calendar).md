@@ -7,13 +7,11 @@ This short manual shows my skills as a documentation engineer. Let us see, how t
 1. [How to remove your event?](#How-to-remove-your-event)
 1. [Contact me](#Contact-me)
 
-<div align="left">
+<div align="center">
       <a href="https://youtu.be/ro7ryoVZzX8">
          <img src="https://img.youtube.com/vi/ro7ryoVZzX8/0.jpg" style="width:800;">
       </a>
 </div>
-
-<iframe width="809" height="455" src="https://www.youtube.com/embed/ro7ryoVZzX8" title="Instructional video sample – Windows Calendar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ## What can you do with Windows Calendar?
 With Microsoft Calendar, you can schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
