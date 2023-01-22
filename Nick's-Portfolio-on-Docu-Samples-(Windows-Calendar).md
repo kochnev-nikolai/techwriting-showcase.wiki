@@ -11,7 +11,7 @@ This short manual shows my skills as a documentation engineer. Let us see, how t
 ## Instructional video sample 
 <div align="left">
       <a href="https://youtu.be/ro7ryoVZzX8">
-         <img src="https://img.youtube.com/vi/ro7ryoVZzX8/0.jpg" style="width:800;">
+         <img src="https://img.youtube.com/vi/ro7ryoVZzX8/0.jpg" style="width:1000;">
       </a>
 </div>
 
