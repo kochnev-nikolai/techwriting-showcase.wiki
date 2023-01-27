@@ -11,7 +11,7 @@ This sample shows my skills as Documentation Engineer. Let us see, how to use th
 
 ## Instructional video sample 
 <div align="left">
-      <a href="https://youtu.be/ro7ryoVZzX8">
+      <a href="https://youtu.be/ro7ryoVZzX8" target="_blank">
          <img src="https://img.youtube.com/vi/ro7ryoVZzX8/0.jpg" style="width:1000;">
       </a>
 </div>
