@@ -79,6 +79,6 @@ Calendar does not ask for any confirmation and the removal occurs immediately.
 ![2023-01-17_14-06-31 (5)](https://user-images.githubusercontent.com/99384643/215067475-bdae5db6-9ee3-436e-95d6-7bf8c3832a07.png)
 
 # Contact me
-If you like this technical documentation sample, contact me.  
-* Email: [nikochnev@googlemail.com](mailto:nikochnev@googlemail.com)  
-* LinkedIn: [kochnev-nickolay](https://www.linkedin.com/in/kochnev-nickolay)
+If you like this technical documentation sample, contact me:  
+* Email: [nikochnev@googlemail.com](mailto:nikochnev@googlemail.com).
+* LinkedIn: [kochnev-nickolay](https://www.linkedin.com/in/kochnev-nickolay).
