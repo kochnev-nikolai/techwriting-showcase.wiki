@@ -45,7 +45,7 @@ You have installed [the Mail and Calendar app](https://apps.microsoft.com/store/
 
 ## How to edit your event?
 
-1. In the Calendar, hover over your event.
+1. In the Calendar app, hover over your event.
 2. In the pop-up window, click **View event** (see the screenshot below).
 3. In the event window that opens, edit the data. 
 4. Click **Save**.
@@ -66,7 +66,7 @@ You have installed [the Mail and Calendar app](https://apps.microsoft.com/store/
 ![2023-01-17_14-04-42 (6)](https://user-images.githubusercontent.com/99384643/213939537-f9b7eeef-abb3-4a37-a42f-96730963ac84.png)
 
 ## How to remove your event?
-1. In the Calendar, right-click on your event.
+1. In the Calendar app, right-click on your event.
 1. In the context menu that appears, click **Delete** (see the screenshot below).  
     * If you are removing a single event, it is instantly removed.
     * If you are removing an event from a series of events, choose one of two options: **Delete one** or **Delete all**.
