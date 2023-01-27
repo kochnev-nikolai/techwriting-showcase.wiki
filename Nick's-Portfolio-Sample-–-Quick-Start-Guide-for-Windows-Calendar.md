@@ -69,7 +69,9 @@ You have installed [the Mail and Calendar app](https://apps.microsoft.com/store/
 1. In the Calendar app, right-click on your event.
 1. In the context menu that appears, click **Delete** (see the screenshot below).  
     * If you are removing a single event, it is instantly removed.
-    * If you are removing an event from a series of events, choose one of two options: **Delete one** or **Delete all**.
+    * If you are removing an event from a series of events, choose one of two options: 
+        * **Delete one** to remove one event.
+        * **Delete all** to remove all events.
 
 **Attention!**  
 Calendar does not ask for any confirmation and the removal occurs immediately.
