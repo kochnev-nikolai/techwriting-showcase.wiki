@@ -20,7 +20,7 @@ This short manual shows my skills as documentation engineer. Let us see, how to 
 With Microsoft Calendar, you can schedule meetings and events and get reminders about upcoming activities, so you always know what’s next.
 
 ## Prerequisites
-You have you installed the Mail and Calendar app and opened it on your PC or laptop.
+You have you installed [the Mail and Calendar app](https://apps.microsoft.com/store/detail/mail-and-calendar/9WZDNCRFHVQM) and opened it on your PC or laptop.
 
 ## How to create a new event?
 1. In Calendar, choose an option:
