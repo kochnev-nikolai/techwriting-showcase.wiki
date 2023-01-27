@@ -57,7 +57,10 @@ You have installed [the Mail and Calendar app](https://apps.microsoft.com/store/
     * create a new event (learn [how to create a new event](#How-to-create-a-new-event)): *Calendar* → *New event*;
     * open the existing event in edit mode (learn [how to edit your event](#How-to-edit-your-event)): *Calendar* → *Hover over your event* → *View event*.
 1. In the event window that opens, click **Repeat** (see the screenshot below).
-1. Fill in the following fields: Start, Repeat interval and End.
+1. Fill in the following fields: 
+    * Start.
+    * Repeat interval. 
+    * End.
 1. Click **Save**.
 
 ![2023-01-17_14-04-42 (6)](https://user-images.githubusercontent.com/99384643/213939537-f9b7eeef-abb3-4a37-a42f-96730963ac84.png)
