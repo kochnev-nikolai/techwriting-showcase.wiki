@@ -45,7 +45,7 @@ You have installed [the Mail and Calendar app](https://apps.microsoft.com/store/
 
 ## How to edit your event?
 
-1. In the Calendar, hover the cursor over your event.
+1. In the Calendar, hover over your event.
 2. In the pop-up window, click **View event** (see the screenshot below).
 3. In the event window that opens, edit the data. 
 4. Click **Save**.
@@ -55,7 +55,7 @@ You have installed [the Mail and Calendar app](https://apps.microsoft.com/store/
 ## How to repeat your event?
 1. Choose one of two options:
     * create a new event (learn [how to create a new event](#How-to-create-a-new-event)): *Calendar* → *New event*;
-    * open the existing event in edit mode (learn [how to edit your event](#How-to-edit-your-event)): *Calendar* → *Hover the cursor over your event* → *View event*.
+    * open the existing event in edit mode (learn [how to edit your event](#How-to-edit-your-event)): *Calendar* → *Hover over your event* → *View event*.
 1. In the event window that opens, click **Repeat** (see the screenshot below).
 1. Fill in the following fields: Start, Repeat interval and End.
 1. Click **Save**.
