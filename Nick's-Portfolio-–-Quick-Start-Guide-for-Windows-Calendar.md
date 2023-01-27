@@ -76,9 +76,9 @@ You have installed [the Mail and Calendar app](https://apps.microsoft.com/store/
 **Attention!**  
 Calendar does not ask for any confirmation and the removal occurs immediately.
 
-![2023-01-17_14-06-31 (3)](https://user-images.githubusercontent.com/99384643/213939541-75e1dd0a-6976-40de-ac53-098baff0a9ed.png)
+![2023-01-17_14-06-31 (5)](https://user-images.githubusercontent.com/99384643/215067475-bdae5db6-9ee3-436e-95d6-7bf8c3832a07.png)
 
-## Contact me
+# Contact me
 If you like this docu sample, contact me.  
 * Email: [nikochnev@googlemail.com](mailto:nikochnev@googlemail.com)  
 * LinkedIn: [kochnev-nickolay](https://www.linkedin.com/in/kochnev-nickolay)
