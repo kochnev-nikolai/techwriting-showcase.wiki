@@ -80,5 +80,5 @@ Calendar does not ask for any confirmation and the removal occurs immediately.
 
 # Contact me
 If you like this technical documentation sample, contact me:  
-* Email: [nikochnev@googlemail.com](mailto:nikochnev@googlemail.com).
+* Email: [nikochnev@gmail.com](mailto:nikochnev@gmail.com).
 * LinkedIn: [kochnev-nickolay](https://www.linkedin.com/in/kochnev-nickolay).
