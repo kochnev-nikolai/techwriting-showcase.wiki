@@ -9,7 +9,8 @@ This sample shows my skills as a Documentation Engineer. Let us see, how to use 
 1. [How to remove your event?](#How-to-remove-your-event)
 1. [Contact me](#Contact-me)
 
-## Instructional video sample (click to watch the video)
+## Instructional video sample
+Сlick to watch the video.
 <div align="left">
       <a href="https://youtu.be/ro7ryoVZzX8">
          <img src="https://img.youtube.com/vi/ro7ryoVZzX8/0.jpg" style="width:1000;">
