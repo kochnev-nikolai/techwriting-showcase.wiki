@@ -1,6 +1,6 @@
 This sample shows my skills as a Documentation Engineer. Let us see, how to use the Calendar app (version 16005.14326.21256.0) in Windows 10.
 # Table of Contents
-1. [Instructional video sample](#Instructional-video-sample) 
+1. [Instructional video sample](# Instructional-video-sample) 
 1. [What can you do with Windows Calendar?](#What-can-you-do-with-Windows-Calendar)
 1. [Prerequisites](#Prerequisites)
 1. [How to create a new event?](#How-to-create-a-new-event)
