@@ -3,7 +3,7 @@ This sample shows my skills as a Documentation Engineer. Let us see, how to use 
 # Table of Contents
 
 1. [Instructional video sample](#instructional-video-sample) 
-1. [What can you do with Windows Calendar?](#what-can-you-do-with-Windows-Calendar)
+1. [What can you do with Windows Calendar?](#what-can-you-do-with-windows-calendar)
 1. [Prerequisites](#prerequisites)
 1. [How to create a new event?](#how-to-create-a-new-event)
 1. [How to edit your event?](#how-to-edit-your-event)
