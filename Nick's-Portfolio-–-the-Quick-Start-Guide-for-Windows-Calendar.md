@@ -5,11 +5,11 @@ This sample shows my skills as a Documentation Engineer. Let us see, how to use 
 1. [Instructional video sample](#instructional-video-sample) 
 1. [What can you do with Windows Calendar?](#what-can-you-do-with-Windows-Calendar)
 1. [Prerequisites](#prerequisites)
-1. [How to create a new event?](#How-to-create-a-new-event)
-1. [How to edit your event?](#How-to-edit-your-event)
-1. [How to repeat your event?](#How-to-repeat-your-event)
-1. [How to remove your event?](#How-to-remove-your-event)
-1. [Contact me](#Contact-me)
+1. [How to create a new event?](#how-to-create-a-new-event)
+1. [How to edit your event?](#how-to-edit-your-event)
+1. [How to repeat your event?](#how-to-repeat-your-event)
+1. [How to remove your event?](#how-to-remove-your-event)
+1. [Contact me](#contact-me)
 
 ## Instructional video sample
 Сlick to watch the video.
