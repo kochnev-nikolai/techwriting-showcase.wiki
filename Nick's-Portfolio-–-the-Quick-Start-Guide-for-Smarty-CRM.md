@@ -16,8 +16,8 @@ You can:
 1. Click **Import** in the area on the left.
 1. On the page that opens, select **Download template to import from Excel**.
 1. Open the template and fill it in.
-> 1. Do not change the column names.
-> 1. Do not fill in the **Location** column. This is where the code for Google maps is placed. Use the **Country, City, and Postal address** columns for normal input.
+    * Do not change the column names.
+    * Do not fill in the **Location** column. This is where the code for Google maps is placed. Use the **Country, City, and Postal address** columns for normal input.
 1. Go back to the **Import contacts from *.xls** page and upload the Excel file to Smarty CRM. To do this, click **Select file** or drag the file into the highlighted area.
 1. Once you upload your contacts, select the contacts check boxes and click Group. Select a group from the drop-down list.
 1. Click **Add to base**.
